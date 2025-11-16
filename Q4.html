@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Team Grid Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      width: 85%;
+      margin: 48px auto 0 auto;
+    }
+    .member {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      padding: 18px 0 14px 0;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .profile {
+      width: 105px;
+      height: 105px;
+      border-radius: 8px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+    .name {
+      font-size: 1.06em;
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+    .role {
+      color: #605f5f;
+      font-size: 0.95em;
+      margin-bottom: 8px;
+    }
+    .logo {
+      margin-top: 6px;
+      height: 24px;
+      max-width: 80px;
+      object-fit: contain;
+      filter: grayscale(15%);
+    }
+  </style>
+</head>
+<body>
+  <div class="team-grid">
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/Vijay_Shekhar_Sharma_Paytm_96f52579b8.jpg" alt="Vijay Shekhar Sharma" class="profile">
+      <div class="name">Vijay Shekhar Sharma</div>
+      <div class="role">Founder & CEO</div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Paytm_Logo.png" alt="Paytm Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/Rectangle_427_637d69bb57.png" alt="Kunal Shah" class="profile">
+      <div class="name">Kunal Shah</div>
+      <div class="role">Founder</div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/CRED-LOGO2.png" alt="CRED Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/amrish_rau_pine_labs_144e5e587c.jpg" alt="Amrish Rau" class="profile">
+      <div class="name">Amrish Rau</div>
+      <div class="role">CEO</div>
+      <img src="https://mma.prnewswire.com/media/812226/Pine_Labs_Logo.jpg?p=facebook" alt="Pine Labs Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/Sampad_swain_Instamojo_f12bf6341e.jpg" alt="Sampad Swain" class="profile">
+      <div class="name">Sampad Swain</div>
+      <div class="role">Co-Founder & CEO</div>
+      <img src="https://static.im-cdn.com/assets/images/logo.d8e416049537.jpg" alt="Instamojo Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/Ankush_Sachdeva_Sharechat_4e44dbbe6b.jpg" alt="Ankush Sachdeva" class="profile">
+      <div class="name">Ankush Sachdeva</div>
+      <div class="role">Co-Founder & CEO</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_gmnWSdx2l72W6pzEBiKthHvj5HTS5MrQA&s" alt="ShareChat Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/bhanu_pratap_singh_sharechat_11fdd7b47a.jpg" alt="Bhanu Pratap Singh" class="profile">
+      <div class="name">Bhanu Pratap Singh</div>
+      <div class="role">Co-Founder & CTO</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_gmnWSdx2l72W6pzEBiKthHvj5HTS5MrQA&s" alt="ShareChat Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/farid_ahsan_sharechat_1251f28141.png" alt="Farid Ahsan" class="profile">
+      <div class="name">Farid Ahsan</div>
+      <div class="role">Co-Founder & COO</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_gmnWSdx2l72W6pzEBiKthHvj5HTS5MrQA&s" alt="ShareChat Logo" class="logo">
+    </div>
+    <div class="member">
+      <img src="https://cdn.masaischool.com/masai-website/Amit_Kumar_Agarwal_Nobroker_a8a279ad91.jpg" alt="Amit Kumar Agarwal" class="profile">
+      <div class="name">Amit Kumar Agarwal</div>
+      <div class="role">Founder & CEO</div>
+      <img src="https://assets.nobroker.in/static/img/logos/nb_logo_trans.png" alt="NoBroker Logo" class="logo">
+    </div>
+  </div>
+</body>
+</html>
